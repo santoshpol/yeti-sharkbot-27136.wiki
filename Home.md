@@ -2,7 +2,7 @@ CAD Design: Ridhaan, Tanuj
 
 Outreach: Nathan, Adhvik
 
-Programming: Nihal, Aryan, Ahaan, Sharann, Adhvik
+Programming: Nihal, Aryan, Ahaan, Sharann
 
 Engineering: Dhruv, Anirudh
 
