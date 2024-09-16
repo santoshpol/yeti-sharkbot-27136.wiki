@@ -1,13 +1,1 @@
-CAD Design: Ridhaan, Tanuj
-
-Outreach: Nathan, Adhvik
-
-Programming: Nihal, Aryan, Ahaan, Sharann, Adhvik
-
-Builders: Dhruv, Anirudh
-
-Engineering Notebook: Abhay, Nathan
-
-Electrical  Engineer: Ridhaan, Abhay
-
-Driver: 
+![image](https://github.com/user-attachments/assets/069d80ed-b527-409b-995d-7f5770e7f6be)
