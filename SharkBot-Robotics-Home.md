@@ -6,7 +6,6 @@ Shark Bot Roles
 
 Builder:
 Dhruv
-Advik
 
 # Designer
 Tanuj
@@ -14,12 +13,14 @@ Ridhaan
 
 # Coder
 Nihal
+Adhvik
 Aryan
 Aahaan 
-Sharon 
+Sharon
 
 # Outreach
 Nathan
+Adhvik
 Annirudh
 
 # Engineering Notebook
