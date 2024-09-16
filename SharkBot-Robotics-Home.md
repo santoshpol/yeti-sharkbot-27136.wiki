@@ -20,7 +20,6 @@ Sharon
 
 # Outreach
 Nathan
-Adhvik
 Annirudh
 
 # Engineering Notebook
