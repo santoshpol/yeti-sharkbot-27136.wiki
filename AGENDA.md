@@ -6,4 +6,4 @@
 
 *Confirm That You can access the github
 
-*Parts to order (Sontosh's homework)
+*Parts to order (Santosh's homework)
