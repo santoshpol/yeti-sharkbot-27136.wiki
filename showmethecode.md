@@ -1,0 +1,11 @@
+**For the full Blocks and OnBot Java code and walkthrough checkout:**
+[https://docs.revrobotics.com/ftc-kick...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbHVsYk4tbERCMVlMSk5lOUNXLXZjTDRhMkRDd3xBQ3Jtc0trdlRLcE5yMVF0NnlkaTdKRWR3MGtVWDMxMlNCLVJXVV9DcjdseThMdXR1MU81VWp3YlB1LXJSdzBIN3Z5elpZZHNuOWV4Sy0zNm9mbUhzZjlHaEZhYkZqcWZteHFVQ1ZCVi1rZ0F6akxxaDNoZjdMOA&q=https%3A%2F%2Fdocs.revrobotics.com%2Fftc-kickoff-concepts%2Finto-the-deep-2024-25%2Fprogramming-teleop%2F&v=LxAXkyWiyjE)
+
+****What we used to build the bot:****
+-REV-45-3529 FTC Starter Kit V3.1: [https://www.revrobotics.com/rev-45-3529/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbTB2NzBFZ0p1S2hsaUgxLV9vakRlMmIyV0dud3xBQ3Jtc0ttb2xraFRMWEZwbUo0Y1RySUlaTVVzVXVGZXFnQWpQYWR4bDNoRlBCXzFDTlVMWlg4UXBBUzlxa1NkUEVybV9GSU96NGFpbldPODVsWjgtdVVqdVFaU0J5SnN4ZzYwa2QwTG9mNmZUdGtQWENXWW9hNA&q=https%3A%2F%2Fwww.revrobotics.com%2Frev-45-3529%2F&v=LxAXkyWiyjE)
+-REV-35-1906 Control & Power Bundle: [https://www.revrobotics.com/rev-35-1906/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbWI5NkJsTEpGcGZPZnB0czNaWE54eU9KdEwzZ3xBQ3Jtc0trT1hPSWxMY0hjSXg4SGRib2hmVmIwZmt1VUQzaUZXOWNDeHdNQWo0WUdTS1dRWWdESEhVVnlOV1liUHZJTEFKcE9QblFYMEFhRWo0bUxEVXllbmNpRC04Z2o5amVTOFVZOW9nLVFYX3J3TTYzcXFDVQ&q=https%3A%2F%2Fwww.revrobotics.com%2Frev-35-1906%2F&v=LxAXkyWiyjE)
+
+Explore the build guide, CAD, Code and more for the 2024-25 REV DUO FTC Starter Bot: [https://docs.revrobotics.com/ftc-kick...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbHZzZEY2Z1VELXUxX3pDRjJaLWhZdHVrNVpCd3xBQ3Jtc0tsVnRYcDJkNmhfVzRZbjlpRDItTzRBa3VqNlBVeFUtWS1QQUZYNHBzQzhGNC01LTZBekI1WXFUZWNEV0luWVNmcHNqRm1udVduNlN3cjBOcTVMQU9meFdLMFlqRTdxY0dHWWVKT3ZEWXVDb2pMazZHZw&q=https%3A%2F%2Fdocs.revrobotics.com%2Fftc-kickoff-concepts&v=LxAXkyWiyjE)
+
+
+[https://www.revrobotics.com](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqazc3V202SWZ6LXl6ajU0MUR1b3JCWXhCLUxBQXxBQ3Jtc0tsZmtJYlQ3azhxN3J5bHJ2ODV0OVZSZkplSExKNXFZZDBnMWNRNURuZnlqUDVPT0txdDdIZnZGcmxvVE4yY1lBNWxDWXZuOU5RaVFIUkhOUUVJclM3Qmh1TkhNQU9rRm1OSEw3STZxMkFPak1QYjN5aw&q=https%3A%2F%2Fwww.revrobotics.com%2F&v=LxAXkyWiyjE)
